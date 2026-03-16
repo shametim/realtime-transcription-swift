@@ -1,0 +1,72 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+# Derived data
+/DerivedData/
+/build/
+/*.xcworkspace
+!default.xcworkspace
+/xcuserdata/
+*.xcuserdatad
+*.xcuserstate
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+project.xcworkspace/
+*.xcfilelist
+
+# CocoaPods
+/Pods/
+
+# Carthage
+/Carthage/Build/
+
+# Swift Package Manager
+/.build/
+/Packages/
+.swiftpm/
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Logs
+*.log
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python virtualenv
+.venv/
+venv/
+
+# Derived / temporary
+*.tmp
+*.temp
+*.orig
+*.backup
+
+# Secrets and env
+.env
+.env.local
+.env.*.local
+
+# Archives
+*.xcarchive
+*.ipa
+
+# Misc
+*.lock
